@@ -185,7 +185,7 @@ Pausa: P, Espacio o Esc. Silencio: M. Con 1 jugador también sirven las teclas d
   - Cambios en `index.html` (clase `tarjeta-generales`), `css/style.css` (sección "Menús que caben en la pantalla" al final) y `js/script.js` (`mostrarPantalla`, `prepararEncaje`, `pedirEncaje`, `encajarMenu`, `ENCAJE` y el arranque).
 - **Versión 4.1** (7 de noviembre de 2026): **código QR en la sala en línea**.
   - Quien crea la sala ve, debajo del código, un QR. Tu amigo lo escanea con la cámara del celular, se abre el juego (no tiene que tenerlo), escribe su nombre en "Prepara tu equipo" y entra solo a la sala.
-  - El QR lleva el enlace `https://santisarm0607.github.io/galaxy-gol/?sala=CODIGO`. Si el juego está publicado en otra dirección, usa esa; si lo abres con Live Server en tu computador (localhost), usa la de GitHub Pages, porque localhost no le sirve a otro aparato.
+  - El QR lleva el enlace `https://santisarmmultimedia.github.io/galaxy-gol/?sala=CODIGO`. Si el juego está publicado en otra dirección, usa esa; si lo abres con Live Server en tu computador (localhost), usa la de GitHub Pages, porque localhost no le sirve a otro aparato.
   - Botón **Compartir enlace**: en celular abre el menú de compartir (WhatsApp, etc.); en computador copia el enlace.
   - El QR lo dibuja la librería qrcode-generator 1.4.4 (jsDelivr, con huella SRI, igual que PeerJS). Si no carga, la sala funciona igual sin el QR.
   - Cambios en `index.html` (script de la librería, `#qr-figura`, `#boton-compartir-sala`, `#aviso-invitacion`), `css/style.css` (`--qr-claro`, `--qr-oscuro` y sección "Código QR de la sala") y `js/script.js` sección 20 (`URL_PUBLICA`, `enlaceDeSala`, `pintarQR`, `compartirSala`, `leerInvitacion`) y sección 21 (`leerInvitacion()` al arrancar).

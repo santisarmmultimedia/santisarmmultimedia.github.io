@@ -3,7 +3,7 @@
 Juego web 3D de combate espacial hecho con **Three.js r128**, HTML, CSS y JavaScript.
 Autor: **David Santiago Sarmiento Salguero (SantiSarm)** · Ingeniería Multimedia, Universidad Simón Bolívar (Cúcuta).
 
-▶ **Jugar:** https://santisarm0607.github.io/galaxy-war/
+▶ **Jugar:** https://santisarmmultimedia.github.io/galaxy-war/
 
 ## Qué tiene
 - Campaña con 2 bandos (Militares y Alienígenas) y 8 jefes.

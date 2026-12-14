@@ -2,7 +2,7 @@
 
 Portafolio web de **Santiago Sarmiento (SantiSarm)**, estudiante de Ingeniería Multimedia · Universidad Simón Bolívar, Cúcuta.
 
-🌐 **Ver la página:** https://santisarm0607.github.io/
+🌐 **Ver la página:** https://santisarmmultimedia.github.io/
 
 ## Secciones
 

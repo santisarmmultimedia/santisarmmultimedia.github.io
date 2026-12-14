@@ -4810,10 +4810,10 @@ function pintarSala() {
 
 // ---- Código QR e invitación (versión 4.1) ----
 // El QR guarda un enlace al juego con el código de la sala, por ejemplo
-// https://santisarm0607.github.io/galaxy-gol/?sala=K7PX
+// https://santisarmmultimedia.github.io/galaxy-gol/?sala=K7PX
 // Quien lo escanea abre el juego en su celular (no tiene que tenerlo), pone su
 // nombre en "Prepara tu equipo" y entra solo a la sala.
-const URL_PUBLICA = 'https://santisarm0607.github.io/galaxy-gol/';
+const URL_PUBLICA = 'https://santisarmmultimedia.github.io/galaxy-gol/';
 let salaInvitada = '';      // código que llegó en el enlace (?sala=…)
 let qrPintado = '';         // para no dibujar el mismo QR una y otra vez
 

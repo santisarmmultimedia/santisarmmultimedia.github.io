@@ -2,7 +2,7 @@
 
 Party game galáctico en pixel art para **2 a 8 jugadores**. Tablero con dado de 10 caras en 3D, cuatro mundos, una estrella fugaz que hay que atrapar y **12 minijuegos** (2D con objetos 3D y 3D). Los celulares son los controles: se agita para lanzar el dado y se inclina para manejar.
 
-**Jugar:** https://santisarm0607.github.io/nebula-party/
+**Jugar:** https://santisarmmultimedia.github.io/nebula-party/
 
 Hecho por **David Santiago Sarmiento Salguero (SantiSarm)**, Ingeniería Multimedia, Universidad Simón Bolívar (Cúcuta).
 

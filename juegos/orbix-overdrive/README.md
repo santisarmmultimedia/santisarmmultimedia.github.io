@@ -28,7 +28,7 @@ Juego web 3D de baloncesto galáctico **3 contra 3**, inspirado en el modo Brawl
 3. En el celular: nombre, equipo, personaje y **¡LISTO!**. El primero en entrar (👑) elige el mapa y si hay bots.
 4. El celular es el control: stick para moverse, stick naranja para atacar, lanzar o pasar (apunta a un compañero), y botones de Súper e Impulso. Para robar, ataca pegado al que tiene el balón. Muestra tu vida y tu súper, y **vibra** cuando te golpean.
 
-> Necesita internet y funciona desde la página publicada en GitHub Pages: https://santisarm0607.github.io/orbix-overdrive/
+> Necesita internet y funciona desde la página publicada en GitHub Pages: https://santisarmmultimedia.github.io/orbix-overdrive/
 
 ## Controles
 

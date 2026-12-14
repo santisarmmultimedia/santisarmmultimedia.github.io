@@ -8,7 +8,7 @@ Juego web de fútbol 4 contra 4 estilo Atari: juega contra Zorp y su equipo, con
 
 ## Jugar
 
-- En línea: `https://santisarm0607.github.io/galaxy-gol/` (cuando GitHub Pages esté activado).
+- En línea: `https://santisarmmultimedia.github.io/galaxy-gol/` (cuando GitHub Pages esté activado).
 - En tu computador: abre `index.html` con Live Server en Visual Studio Code.
 
 ## Controles

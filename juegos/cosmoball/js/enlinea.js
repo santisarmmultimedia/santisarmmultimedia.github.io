@@ -48,7 +48,7 @@
   const URL_QR = "https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js";
   // Dirección pública del juego. El QR la usa cuando el juego está abierto
   // en un lugar al que el otro celular no puede llegar (localhost o Claude).
-  const URL_PUBLICA = "https://santisarm0607.github.io/cosmoball/html/index.html";
+  const URL_PUBLICA = "https://santisarmmultimedia.github.io/cosmoball/html/index.html";
 
   let red = null;               // la conexión (PeerJS o la de prueba local)
   let codigo = null;            // los 4 números de la sala
