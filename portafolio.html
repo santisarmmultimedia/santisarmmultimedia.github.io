@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="color-scheme" content="dark light">
+    <title>Portafolio | Santiago Sarmiento</title>
+    <meta name="description" content="Portafolio de proyectos de diseño gráfico, branding, animación y diseño editorial de Santiago Sarmiento.">
+    <!-- para que se vea bonito al compartir el enlace (WhatsApp, LinkedIn, etc.) -->
+    <link rel="canonical" href="https://santisarm0607.github.io/portafolio.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Santiago Sarmiento">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:title" content="Portafolio | Santiago Sarmiento">
+    <meta property="og:description" content="Portafolio de proyectos de diseño gráfico, branding, animación y diseño editorial de Santiago Sarmiento.">
+    <meta property="og:url" content="https://santisarm0607.github.io/portafolio.html">
+    <meta property="og:image" content="https://santisarm0607.github.io/img/og-portada.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Santiago Sarmiento, Ingeniero Multimedia">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.ico?v=2" sizes="48x48">
+    <link rel="icon" href="img/favicon.png?v=2" type="image/png"> <!-- tu muñequito en la pestaña -->
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=2"> <!-- ícono si guardan la página en el celular -->
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/tema.js"></script> <!-- modo claro/oscuro guardado (va antes de dibujar) -->
+    <script src="js/main.js" defer></script> <!-- efectos con JavaScript (ver js/main.js) -->
+    <script src="js/efectos.js" defer></script> <!-- la capa divertida: sonidos, estrellas, logros (ver js/efectos.js) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="pagina-marca">
+
+    <header class="header">
+        <div class="contenedor header__contenedor">
+            <a href="index.html" class="header__logo" aria-label="Ir al inicio - Santisarm">
+                <span class="marca" aria-hidden="true">
+                    <span class="marca__ss"><span class="marca__s marca__s--a">S</span><span class="marca__s marca__s--b">S</span></span>
+                    <span class="marca__txt">Santisarm</span>
+                </span>
+            </a>
+            <nav aria-label="Menú principal">
+                <ul class="nav__lista">
+                    <li><a href="index.html" class="nav__enlace">Inicio</a></li>
+                    <li><a href="portafolio.html" class="nav__enlace nav__enlace--activo" aria-current="page">Portafolio</a></li>
+                    <li><a href="juegos.html" class="nav__enlace">Juegos</a></li>
+                    <li><a href="contacto.html" class="nav__enlace">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="portafolio-intro portada" aria-labelledby="titulo-portafolio">
+            <span class="contacto-rapido__orbe contacto-rapido__orbe--a" aria-hidden="true"></span>
+            <span class="contacto-rapido__orbe contacto-rapido__orbe--b" aria-hidden="true"></span>
+            <span class="contacto-rapido__estrellas" aria-hidden="true"></span>
+            <div class="portada__iconos" aria-hidden="true">
+                <svg class="portada__icono portada__icono--1" style="--prof:1.6" viewBox="0 0 24 24"><path d="M12 2l5 8-5 12-5-12z M12 10v5"/></svg>
+                <svg class="portada__icono portada__icono--2" style="--prof:0.9" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z"/></svg>
+                <svg class="portada__icono portada__icono--3" style="--prof:1.3" viewBox="0 0 24 24"><path d="M3 20C8 2 16 22 21 4"/><circle cx="3" cy="20" r="1.6"/><circle cx="21" cy="4" r="1.6"/></svg>
+                <svg class="portada__icono portada__icono--4" style="--prof:0.7" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z M3 13l9 5 9-5"/></svg>
+                <svg class="portada__icono portada__icono--5" style="--prof:1.8" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 17l5-5 4 4 3-3 6 6"/></svg>
+                <svg class="portada__icono portada__icono--6" style="--prof:1.1" viewBox="0 0 24 24"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
+            </div>
+            <div class="contenedor portada__rejilla">
+                <div class="portada__texto">
+                    <span class="portada__etiqueta">Portafolio · 2026</span>
+                    <p id="titulo-portafolio" class="portafolio-intro__titulo portada__titulo"><span class="portada__palabra">Mi</span> <span class="portada__palabra">Portafolio</span></p>
+                    <p class="portada__rota" aria-hidden="true">Aquí vas a ver <span class="portada__area" data-areas="branding|diseño gráfico|publicidad|diseño editorial|desarrollo web">diseño</span></p>
+                    <p class="portafolio-intro__texto portada__lead">
+                        Una selección de proyectos de diseño gráfico, branding, animación y diseño editorial
+                        en los que he trabajado durante mi formación como Ingeniero Multimedia.
+                    </p>
+                    <ul class="portada__cifras">
+                        <li><span class="portada__num" data-contar="12">12</span><span>proyectos</span></li>
+                        <li><span class="portada__num" data-contar="5">5</span><span>áreas de diseño</span></li>
+                        <li><span class="portada__num"><span aria-hidden="true">🏆</span> 3.º</span><span>puesto en Colombia 5.0</span></li>
+                    </ul>
+                    <a href="#proyectos" class="portada__bajar">Explorar proyectos <span aria-hidden="true">↓</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="proyectos" id="proyectos" aria-label="Lista de proyectos">
+            <div class="contenedor">
+                <!-- Filtros: los activa js/main.js. Cada tarjeta dice sus filtros en data-filtro="..." -->
+                <div class="filtros" role="group" aria-label="Filtrar proyectos por tipo" hidden>
+                    <button type="button" class="filtro" data-filtro="todos" aria-pressed="true">Todos</button>
+                    <button type="button" class="filtro" data-filtro="branding" aria-pressed="false">Branding</button>
+                    <button type="button" class="filtro" data-filtro="diseno" aria-pressed="false">Diseño gráfico</button>
+                    <button type="button" class="filtro" data-filtro="publicidad" aria-pressed="false">Publicidad</button>
+                    <button type="button" class="filtro" data-filtro="animacion" aria-pressed="false">Animación</button>
+                    <button type="button" class="filtro" data-filtro="fotografia" aria-pressed="false">Fotografía</button>
+                    <button type="button" class="filtro" data-filtro="editorial" aria-pressed="false">Editorial</button>
+                    <button type="button" class="filtro" data-filtro="web" aria-pressed="false">Web</button>
+                </div>
+
+                <ul class="proyectos__lista">
+
+                    <li class="proyecto proyecto--premio" data-filtro="web">
+                        <span class="proyecto__destacado"><span aria-hidden="true">★</span> Proyecto destacado</span>
+                        <img class="proyecto__imagen" src="img/proyecto8-slotnova.webp" alt="Logo de SlotNova, planificación inteligente, sobre fondo azul oscuro" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Hackatón · Aplicación web</span>
+                            <p class="proyecto__titulo">SlotNova — Planificación inteligente</p>
+                            <p class="proyecto__premio"><span aria-hidden="true">🏆</span> Tercer puesto · Colombia 5.0</p>
+                            <p class="proyecto__descripcion">
+                                Página web que genera horarios escolares de forma automática, optimizando la distribución de clases y evitando conflictos entre grados, cursos y docentes.
+                            </p>
+                            <p class="proyecto__rol"><strong>Mi rol:</strong> Ayudé a programar y a plantear mejoras, y con Cielo hice el logo.</p>
+                            <ul class="proyecto__etiquetas" aria-label="Herramientas y tipo de trabajo"><li>VS Code</li><li>Claude (IA)</li><li>Illustrator</li></ul>
+                            <p class="proyecto__colaboracion">En equipo con Cielo Caicedo y Santiago Colmenares</p>
+                            <a class="proyecto__ver" href="proyecto-slotnova.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                    <li class="proyecto" data-filtro="branding diseno">
+                        <img class="proyecto__imagen" src="img/proyecto1-feudoux.webp" alt="Etiqueta de vino Feu Doux Delux con estilo de grabado, copa en llamas rodeada de vides" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Diseño Gráfico / Branding</span>
+                            <p class="proyecto__titulo">Feu Doux Delux</p>
+                            <p class="proyecto__descripcion">
+                                Etiqueta de vino con estilo de grabado (engraving), creada como una metáfora
+                                de las amistades profundas: construidas con calma y compartidas sin prisa.
+                            </p>
+                            <p class="proyecto__rol"><strong>Mi rol:</strong> Bocetos, concepto, paleta, tipografía y mood board.</p>
+                            <ul class="proyecto__etiquetas" aria-label="Herramientas y tipo de trabajo"><li>Illustrator</li></ul>
+                            <a class="proyecto__ver" href="proyecto-feu-doux.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                    <li class="proyecto" data-filtro="diseno">
+                        <img class="proyecto__imagen" src="img/proyecto2-marvel.webp" alt="Pendón informativo con estilo de cómic sobre la historia de Marvel Comics" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Identidad Visual</span>
+                            <p class="proyecto__titulo">¿Qué es Marvel Comics?</p>
+                            <p class="proyecto__descripcion">
+                                Pendón de tema libre con estilo visual tipo cómic, explicando la historia y
+                                curiosidades del universo Marvel, con una identidad visual clara y consistente.
+                            </p>
+                            <p class="proyecto__rol"><strong>Mi rol:</strong> Boceto, idea, información y pendón completo.</p>
+                            <ul class="proyecto__etiquetas" aria-label="Herramientas y tipo de trabajo"><li>Illustrator</li></ul>
+                            <a class="proyecto__ver" href="proyecto-marvel.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                    <li class="proyecto" data-filtro="branding">
+                        <img class="proyecto__imagen" src="img/proyecto3-santisarm-marca.webp" alt="Portada del manual de marca Santisarm Animation: logo de estrella azul, el nombre y olas azules" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Branding & Identidad Corporativa</span>
+                            <p class="proyecto__titulo">Santisarm Animation — Manual de Marca</p>
+                            <p class="proyecto__descripcion">
+                                Manual de marca de un estudio de animación ficticio: logo y sus variantes, usos correctos e incorrectos, versiones en positivo y negativo, tipografías, paleta de colores y mockups. Se imprimió al final.
+                            </p>
+                            <p class="proyecto__rol"><strong>Mi rol:</strong> Logo, manual, mockups y envío a impresión.</p>
+                            <ul class="proyecto__etiquetas" aria-label="Herramientas y tipo de trabajo"><li>Illustrator</li></ul>
+                            <a class="proyecto__ver" href="proyecto-santisarm-animation.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                    <li class="proyecto" data-filtro="editorial">
+                        <img class="proyecto__imagen" src="img/proyecto4-revista.webp" alt="Página de revista digital sobre excelencia deportiva de la Universidad Simón Bolívar" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Diagramación Editorial</span>
+                            <p class="proyecto__titulo">Revista Up Date — Excelencia USB</p>
+                            <p class="proyecto__descripcion">
+                                Diagramación y diseño de 3 páginas para una revista digital institucional,
+                                presentada en el Showroom semestral de la Universidad Simón Bolívar.
+                            </p>
+                            <p class="proyecto__rol"><strong>Mi rol:</strong> La página de Excelencia Académica y parte de la Cultural.</p>
+                            <ul class="proyecto__etiquetas" aria-label="Herramientas y tipo de trabajo"><li>Illustrator</li><li>Photoshop</li></ul>
+                            <p class="proyecto__colaboracion">En conjunto con Santiago Daniel Colmenares</p>
+                            <a class="proyecto__ver" href="proyecto-revista-up-date.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                    <li class="proyecto" data-filtro="publicidad">
+                        <img class="proyecto__imagen" src="img/proyecto5-lovemarket.webp" alt="Afiche promocional Love Market feria de oportunidades con personaje ilustrado de corazón" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Pieza Publicitaria</span>
+                            <p class="proyecto__titulo">Love Market — Feria de Oportunidades</p>
+                            <p class="proyecto__descripcion">
+                                Pieza gráfica promocional para MacondoLab Cúcuta, creada para el evento que
+                                conecta emprendimientos con la comunidad de la Universidad Simón Bolívar.
+                            </p>
+                            <p class="proyecto__rol"><strong>Mi rol:</strong> Enfoque retro, pieza gráfica completa y logo.</p>
+                            <ul class="proyecto__etiquetas" aria-label="Herramientas y tipo de trabajo"><li>Illustrator</li></ul>
+                            <p class="proyecto__colaboracion">En conjunto con Cielo Caicedo</p>
+                            <a class="proyecto__ver" href="proyecto-love-market.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                    <li class="proyecto" data-filtro="publicidad">
+                        <img class="proyecto__imagen" src="img/proyecto6-perfumeria.webp" alt="Pieza publicitaria Trío Amoroso de 1076 Perfumería con tres frascos de perfume" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Campaña Publicitaria</span>
+                            <p class="proyecto__titulo">1076 Perfumería — Campaña "Trío Amoroso"</p>
+                            <p class="proyecto__descripcion">
+                                Campaña del Día del Amor y la Amistad para una perfumería: 5 piezas gráficas para redes y un video promocional, con la idea de que una compra trae tres perfumes.
+                            </p>
+                            <p class="proyecto__rol"><strong>Mi rol:</strong> Diagramación de las piezas y el video, en conjunto.</p>
+                            <ul class="proyecto__etiquetas" aria-label="Herramientas y tipo de trabajo"><li>Illustrator</li><li>Photoshop</li><li>CapCut</li></ul>
+                            <p class="proyecto__colaboracion">En conjunto con Cielo Caicedo</p>
+                            <a class="proyecto__ver" href="proyecto-trio-amoroso.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                    <li class="proyecto" data-filtro="branding">
+                        <img class="proyecto__imagen" src="img/proyecto7-flama.webp" alt="Camiseta con el nuevo logotipo de Flama, escuela de liderazgo" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Branding & Merchandising</span>
+                            <p class="proyecto__titulo">Flama — Rebranding Escuela de Liderazgo</p>
+                            <p class="proyecto__descripcion">
+                                Rebranding de Flama, escuela de liderazgo: nuevo logotipo y diseño de camiseta
+                                oficial con la frase "Chispa que inspira, fuego que permanece".
+                            </p>
+                            <p class="proyecto__rol"><strong>Mi rol:</strong> Logo, camisetas, mockups y aprobación.</p>
+                            <ul class="proyecto__etiquetas" aria-label="Herramientas y tipo de trabajo"><li>Illustrator</li></ul>
+                            <a class="proyecto__ver" href="proyecto-flama.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                    <li class="proyecto" data-filtro="diseno">
+                        <img class="proyecto__imagen" src="img/proyecto12-perfil-tarjeta.webp" alt="Parte superior del perfil innprendedor de Santisarm, Ingeniero Multimedia, en azul con patrón de cuadros" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Diseño · Perfil creativo</span>
+                            <p class="proyecto__titulo">Perfil innprendedor</p>
+                            <p class="proyecto__descripcion">
+                                Mi perfil en un diseño creativo y diferente: arquetipo, CHAI, fortalezas y debilidades, con un personaje propio y un desplegable, para la materia de innovación y emprendimiento.
+                            </p>
+                            <p class="proyecto__rol"><strong>Mi rol:</strong> La temática, la diagramación, el personaje y el desplegable.</p>
+                            <ul class="proyecto__etiquetas" aria-label="Herramientas y tipo de trabajo"><li>Illustrator</li></ul>
+                            <a class="proyecto__ver" href="proyecto-perfil-innprendedor.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                    <li class="proyecto" data-filtro="animacion">
+                        <img class="proyecto__imagen" src="img/proyecto9-ultima-cena.webp" alt="Escena de La última cena, stop motion en blanco y negro con manos de plastilina sobre una mesa" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Animación · Stop Motion</span>
+                            <p class="proyecto__titulo">La última cena — Stop motion</p>
+                            <p class="proyecto__descripcion">
+                                Cortometraje stop motion con plastilina, de tono oscuro y un giro inesperado, hecho en equipo para la materia de animación 2D cumpliendo los principios de la animación.
+                            </p>
+                            <p class="proyecto__rol"><strong>Mi rol:</strong> Escenarios, fotos, movimientos y edición.</p>
+                            <ul class="proyecto__etiquetas" aria-label="Herramientas y tipo de trabajo"><li>App Stop Motion</li><li>Premiere</li></ul>
+                            <p class="proyecto__colaboracion">En equipo con Cielo Caicedo, Santiago Colmenares, Diego Quintero y Juan Manuel Ramírez</p>
+                            <a class="proyecto__ver" href="proyecto-la-ultima-cena.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                    <li class="proyecto" data-filtro="fotografia">
+                        <img class="proyecto__imagen" src="img/proyecto10-dulce-suspension-tarjeta.webp" alt="Postre de mousse rosado sobre un plato blanco con pétalos y rosas rojas flotando sobre fondo blanco" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Fotografía de producto</span>
+                            <p class="proyecto__titulo">Dulce Suspensión — Fotografía de producto</p>
+                            <p class="proyecto__descripcion">
+                                Fotografía de un postre con rosas suspendidas sobre fondo blanco minimalista: amor, romance y delicadeza, con la regla de los tercios y luz difusa.
+                            </p>
+                            <p class="proyecto__rol"><strong>Mi rol:</strong> La temática y la propuesta, con Cielo, y la toma de la foto.</p>
+                            <ul class="proyecto__etiquetas" aria-label="Herramientas y tipo de trabajo"><li>Photoshop</li></ul>
+                            <p class="proyecto__colaboracion">En conjunto con Cielo Caicedo y Diego Alejandro Quintero</p>
+                            <a class="proyecto__ver" href="proyecto-dulce-suspension.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                    <li class="proyecto" data-filtro="fotografia">
+                        <img class="proyecto__imagen" src="img/proyecto11-bodegon-tarjeta.webp" alt="Bodegón sobre una mesa con una botella de vino, una copa servida, otra caída, velas derretidas, pétalos y un anillo" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Fotografía · Bodegón</span>
+                            <p class="proyecto__titulo">La propuesta que nunca sucedió — Bodegón</p>
+                            <p class="proyecto__descripcion">
+                                Bodegón sobre el desamor, para la materia de fotografía digital: «lo que queda en la mesa cuando la respuesta es no», con el triángulo de exposición en ISO 800, f/5.6 y 1/60 s.
+                            </p>
+                            <p class="proyecto__rol"><strong>Mi rol:</strong> La idea y el trasfondo, con Cielo, y las fotos entre los tres.</p>
+                            <ul class="proyecto__etiquetas" aria-label="Herramientas y tipo de trabajo"><li>Photoshop</li></ul>
+                            <p class="proyecto__colaboracion">En conjunto con Cielo Caicedo y Diego Alejandro Quintero</p>
+                            <a class="proyecto__ver" href="proyecto-bodegon.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>
+        </section>
+
+        <section class="contacto-rapido" aria-labelledby="titulo-contacto-rapido">
+            <span class="contacto-rapido__orbe contacto-rapido__orbe--a" aria-hidden="true"></span>
+            <span class="contacto-rapido__orbe contacto-rapido__orbe--b" aria-hidden="true"></span>
+            <span class="contacto-rapido__estrellas" aria-hidden="true"></span>
+            <div class="contenedor">
+                <span class="contacto-rapido__chip"><span class="contacto-rapido__punto" aria-hidden="true"></span>Abierto a oportunidades, prácticas y proyectos</span>
+                <p id="titulo-contacto-rapido" class="contacto-rapido__titulo">¿Te gustó mi trabajo?</p>
+                <p class="contacto-rapido__subtitulo">Cuéntame qué necesitas. Me encantaría sumarme a tu equipo o ayudarte a sacar tu proyecto adelante.</p>
+                <div class="contacto-rapido__acciones">
+                    <a href="contacto.html" class="boton boton--primario">Contáctame</a>
+                    <a href="https://www.linkedin.com/in/david-santiago-sarmiento-salguero-2a3740448" class="boton contacto-rapido__ghost" target="_blank" rel="noopener noreferrer">Ver mi LinkedIn</a>
+                </div>
+                <p class="contacto-rapido__correo">
+                    <a href="mailto:santisarm.multimedia@gmail.com">santisarm.multimedia@gmail.com</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor footer__contenedor">
+            <nav class="footer__redes" aria-label="Mis perfiles en línea">
+                <a href="https://www.linkedin.com/in/david-santiago-sarmiento-salguero-2a3740448" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.behance.net/davidssarmien1" target="_blank" rel="noopener noreferrer">Behance</a>
+                <a href="https://www.instagram.com/santisarmstudio" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.youtube.com/@SantisarmStudio" target="_blank" rel="noopener noreferrer">YouTube</a>
+                <a href="https://www.tiktok.com/@santisarmstudio" target="_blank" rel="noopener noreferrer">TikTok</a>
+            </nav>
+            <p class="footer__copy">© 2026 Santiago Sarmiento · Ingeniero Multimedia</p>
+        </div>
+    </footer>
+
+</body>
+</html>

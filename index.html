@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="color-scheme" content="dark light">
+    <title>Santiago Sarmiento | Ingeniero Multimedia</title>
+    <meta name="description" content="Portafolio profesional de Santiago Sarmiento, estudiante de Ingeniería Multimedia especializado en diseño gráfico, animación, UI/UX y desarrollo web.">
+    <!-- para que se vea bonito al compartir el enlace (WhatsApp, LinkedIn, etc.) -->
+    <link rel="canonical" href="https://santisarm0607.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Santiago Sarmiento">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:title" content="Santiago Sarmiento | Ingeniero Multimedia">
+    <meta property="og:description" content="Portafolio profesional de Santiago Sarmiento, estudiante de Ingeniería Multimedia especializado en diseño gráfico, animación, UI/UX y desarrollo web.">
+    <meta property="og:url" content="https://santisarm0607.github.io/">
+    <meta property="og:image" content="https://santisarm0607.github.io/img/og-portada.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Santiago Sarmiento, Ingeniero Multimedia">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.ico?v=2" sizes="48x48">
+    <link rel="icon" href="img/favicon.png?v=2" type="image/png"> <!-- tu muñequito en la pestaña -->
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=2"> <!-- ícono si guardan la página en el celular -->
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/tema.js"></script> <!-- modo claro/oscuro guardado (va antes de dibujar) -->
+    <script src="js/main.js" defer></script> <!-- efectos con JavaScript (ver js/main.js) -->
+    <script src="js/efectos.js" defer></script> <!-- la capa divertida: sonidos, estrellas, logros (ver js/efectos.js) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="pagina-marca pagina-inicio">
+
+    <header class="header">
+        <div class="contenedor header__contenedor">
+            <a href="index.html" class="header__logo" aria-label="Ir al inicio - Santisarm">
+                <span class="marca" aria-hidden="true">
+                    <span class="marca__ss"><span class="marca__s marca__s--a">S</span><span class="marca__s marca__s--b">S</span></span>
+                    <span class="marca__txt">Santisarm</span>
+                </span>
+            </a>
+            <nav aria-label="Menú principal">
+                <ul class="nav__lista">
+                    <li><a href="index.html" class="nav__enlace nav__enlace--activo" aria-current="page">Inicio</a></li>
+                    <li><a href="portafolio.html" class="nav__enlace">Portafolio</a></li>
+                    <li><a href="juegos.html" class="nav__enlace">Juegos</a></li>
+                    <li><a href="contacto.html" class="nav__enlace">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero hero--nombre" aria-labelledby="titulo-principal">
+            <div class="contenedor hero__contenedor">
+                <div class="hero__texto">
+                    <p class="hero__subtitulo">Ingeniero Multimedia</p>
+                    <h1 id="titulo-principal" class="hero__titulo" aria-label="Santiago Sarmiento"><span class="hero__linea"><span class="l" style="--i:0" aria-hidden="true">S</span><span class="l" style="--i:1" aria-hidden="true">a</span><span class="l" style="--i:2" aria-hidden="true">n</span><span class="l" style="--i:3" aria-hidden="true">t</span><span class="l" style="--i:4" aria-hidden="true">i</span><span class="l" style="--i:5" aria-hidden="true">a</span><span class="l" style="--i:6" aria-hidden="true">g</span><span class="l" style="--i:7" aria-hidden="true">o</span></span> <span class="hero__linea"><span class="l" style="--i:8" aria-hidden="true">S</span><span class="l" style="--i:9" aria-hidden="true">a</span><span class="l" style="--i:10" aria-hidden="true">r</span><span class="l" style="--i:11" aria-hidden="true">m</span><span class="l" style="--i:12" aria-hidden="true">i</span><span class="l" style="--i:13" aria-hidden="true">e</span><span class="l" style="--i:14" aria-hidden="true">n</span><span class="l" style="--i:15" aria-hidden="true">t</span><span class="l" style="--i:16" aria-hidden="true">o</span></span></h1>
+                    <p class="hero__bio hero__lema">Creo experiencias digitales: ideas que <span class="lema__v">se ven</span>, <span class="lema__v">se oyen</span>, <span class="lema__v">se mueven</span> y <span class="lema__v">se sienten</span>.</p>
+                    <p class="hero__uni">Universidad Simón Bolívar · Cúcuta</p>
+                    <div class="hero__botones">
+                        <a href="portafolio.html" class="boton boton--primario">Ver Portafolio</a>
+                    </div>
+                </div>
+            </div>
+            <!-- ondas de luz en las esquinas (solo decoración) -->
+            <div class="hero__curvas" aria-hidden="true">
+                <svg class="hero__curva hero__curva--arriba" viewBox="0 0 460 340" preserveAspectRatio="xMinYMin meet">
+                    <path d="M0 0 H300 C232 78 122 132 0 218 Z" fill="#0b1b5b"/>
+                    <path class="hero__curva-banda" d="M236 0 C176 70 88 114 0 176"/>
+                    <path class="hero__curva-linea" d="M345 0 C268 92 140 160 0 262"/>
+                </svg>
+                <svg class="hero__curva hero__curva--abajo" viewBox="0 0 700 400" preserveAspectRatio="xMaxYMax meet">
+                    <path d="M700 20 C682 205 505 342 180 400 H700 Z" fill="#0b1b5b"/>
+                    <path class="hero__curva-banda" d="M700 112 C652 242 505 352 330 400"/>
+                    <path class="hero__curva-linea" d="M700 -35 C700 170 530 325 70 400"/>
+                </svg>
+            </div>
+        </section>
+
+        <section class="sobre" aria-labelledby="titulo-sobre">
+            <div class="contenedor">
+                <p id="titulo-sobre" class="habilidades__titulo">Sobre mí</p>
+<div class="sobre__caja">
+                                    <p class="sobre__texto">Estudio Ingeniería Multimedia y me apasiona todo lo que une la creatividad con la tecnología: diseño, código, animación, videojuegos y todo lo que aún me falta por explorar.</p>
+                    <span class="sobre__luz" aria-hidden="true"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="destacados" aria-labelledby="titulo-destacados">
+            <div class="contenedor">
+                <p id="titulo-destacados" class="habilidades__titulo">Proyectos destacados</p>
+                <p class="seccion__subtitulo">Una muestra de mi trabajo en diseño, web y publicidad</p>
+                <ul class="proyectos__lista">
+
+                    <li class="proyecto proyecto--premio" data-filtro="web">
+                        <span class="proyecto__destacado"><span aria-hidden="true">★</span> Proyecto destacado</span>
+                        <img class="proyecto__imagen" src="img/proyecto8-slotnova.webp" alt="Logo de SlotNova, planificación inteligente, sobre fondo azul oscuro" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Hackatón · Aplicación web</span>
+                            <p class="proyecto__titulo">SlotNova — Planificación inteligente</p>
+                            <p class="proyecto__premio"><span aria-hidden="true">🏆</span> Tercer puesto · Colombia 5.0</p>
+                            <p class="proyecto__descripcion">
+                                Página web que genera horarios escolares de forma automática, evitando conflictos entre grados, cursos y docentes.
+                            </p>
+                            <p class="proyecto__colaboracion">En equipo con Cielo Caicedo y Santiago Colmenares</p>
+                            <a class="proyecto__ver" href="proyecto-slotnova.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                    <li class="proyecto" data-filtro="diseno">
+                        <img class="proyecto__imagen" src="img/proyecto2-marvel.webp" alt="Pendón informativo con estilo de cómic sobre la historia de Marvel Comics" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Identidad Visual</span>
+                            <p class="proyecto__titulo">¿Qué es Marvel Comics?</p>
+                            <p class="proyecto__descripcion">
+                                Pendón de tema libre con estilo visual tipo cómic, explicando la historia y
+                                curiosidades del universo Marvel, con una identidad visual clara y consistente.
+                            </p>
+                            <a class="proyecto__ver" href="proyecto-marvel.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+                    <li class="proyecto" data-filtro="publicidad">
+                        <img class="proyecto__imagen" src="img/proyecto5-lovemarket.webp" alt="Afiche promocional Love Market feria de oportunidades con personaje ilustrado de corazón" width="360" height="210" loading="lazy">
+                        <div class="proyecto__contenido">
+                            <span class="proyecto__categoria">Pieza Publicitaria</span>
+                            <p class="proyecto__titulo">Love Market — Feria de Oportunidades</p>
+                            <p class="proyecto__descripcion">
+                                Pieza gráfica promocional para MacondoLab Cúcuta, creada para el evento que
+                                conecta emprendimientos con la comunidad de la Universidad Simón Bolívar.
+                            </p>
+                            <p class="proyecto__colaboracion">En conjunto con Cielo Caicedo</p>
+                            <a class="proyecto__ver" href="proyecto-love-market.html">Ver proyecto <span class="proyecto__flecha" aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+
+
+                </ul>
+                <p class="destacados__mas"><a href="portafolio.html" class="boton boton--secundario">Ver los 12 proyectos</a></p>
+            </div>
+        </section>
+
+        <section class="habilidades" aria-labelledby="titulo-habilidades">
+            <div class="contenedor">
+                <p id="titulo-habilidades" class="habilidades__titulo">Habilidades</p>
+                <div class="areas">
+                    <div class="area">
+                        <ul class="area__lista">
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-2" style="--nivel:85%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Branding</span><span class="nivel__dato">Avanzado · 85%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <p class="nivel__texto" id="nivel-2" hidden>Logos y manuales de marca completos, como el de Santisarm Animation, Flama y Love Market.</p>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-4" style="--nivel:75%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Publicidad</span><span class="nivel__dato">Intermedio-alto · 75%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <p class="nivel__texto" id="nivel-4" hidden>Piezas para clientes reales, como 1076 Perfumería, y para eventos como Love Market: conectar con lo que quiere el cliente.</p>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-6" style="--nivel:60%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Animación</span><span class="nivel__dato">Intermedio · 60%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <p class="nivel__texto" id="nivel-6" hidden>Animación 2D, stop motion y motion graphics en After Effects: aprendiendo y avanzando hacia el estudio.</p>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-3" style="--nivel:55%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Ilustración</span><span class="nivel__dato">Intermedio · 55%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <p class="nivel__texto" id="nivel-3" hidden>Manejo muy bien Illustrator para piezas gráficas; los personajes los sigo practicando.</p>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-7" style="--nivel:55%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Fotografía digital</span><span class="nivel__dato">Intermedio · 55%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <p class="nivel__texto" id="nivel-7" hidden>Buen ojo para tomar fotos y desarrollar conceptos, como el postre flotante y el bodegón; me falta aprender más edición.</p>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-5" style="--nivel:50%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">UI/UX</span><span class="nivel__dato">Intermedio · 50%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <p class="nivel__texto" id="nivel-5" hidden>Prototipos y flujos en Figma, todavía con apoyo.</p>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-8" style="--nivel:50%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Modelado 3D</span><span class="nivel__dato">Intermedio · 50%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <p class="nivel__texto" id="nivel-8" hidden>Modelado en 3ds Max con apoyo, como mi espada; en aprendizaje.</p>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-9" style="--nivel:50%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Desarrollo Web</span><span class="nivel__dato">Intermedio · 50%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <p class="nivel__texto" id="nivel-9" hidden>HTML, CSS y JavaScript: conozco lo básico y me apoyo en la IA para programar rápido, como en esta página.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="habilidades__pista">Toca una habilidad para ver más · la barra muestra mi nivel</p>
+            </div>
+        </section>
+
+        <section class="proceso" aria-labelledby="titulo-proceso">
+            <div class="contenedor">
+                <p id="titulo-proceso" class="habilidades__titulo">Cómo trabajo</p>
+                <ol class="proceso__lista">
+                    <li class="paso"><span class="paso__icono paso__icono--escuchar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5zM8 9h8M8 12h5"/></svg></span><p class="paso__titulo">1. Escuchar</p><p>Escucho la idea del cliente: qué busca exactamente, todo el trasfondo y el porqué de lo que pide.</p></li>
+                    <li class="paso"><span class="paso__icono paso__icono--proponer" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h8v8H3V4zM13 4h8v5h-8V4zM13 11h8v9h-8v-9zM3 14h8v6H3v-6z"/></svg></span><p class="paso__titulo">2. Proponer</p><p>Le muestro ideas y opciones, con sugerencias cuando hacen falta, bocetos y moodboards.</p></li>
+                    <li class="paso"><span class="paso__icono paso__icono--disenar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l1-4L16.5 4.5a2 2 0 0 1 3 3L8 19l-4 1zM14 7l3 3"/></svg></span><p class="paso__titulo">3. Diseñar a la vista</p><p>Empiezo los diseños y voy mostrando el avance, para aplicar a tiempo los cambios que pida.</p></li>
+                    <li class="paso"><span class="paso__icono paso__icono--entregar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><p class="paso__titulo">4. Entregar</p><p>Presento el resultado final de la mejor forma, con mockups si hacen falta, y me aseguro de que el cliente quede satisfecho.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="trayecto" aria-labelledby="titulo-trayecto">
+            <div class="contenedor">
+                <p id="titulo-trayecto" class="habilidades__titulo">Mi trayecto</p>
+                <ol class="linea">
+                    <li class="linea__item"><span class="linea__punto" aria-hidden="true"></span><span class="linea__fecha">2024-1 · Primer semestre</span><p class="linea__titulo">Ingreso a Ingeniería Multimedia</p><p>Empiezo en la Universidad Simón Bolívar, sede Cúcuta. Entre 2024-1 y 2025-1 empiezo a ver las materias propias de la carrera.</p></li>
+                    <li class="linea__item"><span class="linea__punto" aria-hidden="true"></span><span class="linea__fecha">2025-1 · Tercer semestre</span><p class="linea__titulo">Diseño gráfico</p><p>Elaboro la etiqueta de <a href="proyecto-feu-doux.html">Feu Doux Delux</a> y el pendón de <a href="proyecto-marvel.html">Marvel Comics</a>.</p></li>
+                    <li class="linea__item"><span class="linea__punto" aria-hidden="true"></span><span class="linea__fecha">2025-2 · Cuarto semestre</span><p class="linea__titulo">Diseño gráfico digital</p><p>Hago el manual de marca de <a href="proyecto-santisarm-animation.html">Santisarm Animation</a> y la <a href="proyecto-revista-up-date.html">revista Up Date</a>.</p></li>
+                    <li class="linea__item"><span class="linea__punto" aria-hidden="true"></span><span class="linea__fecha">2026-1 · Quinto semestre</span><p class="linea__titulo">Animación 2D y perfil innprendedor</p><p>En animación 2D hago un <a href="proyecto-la-ultima-cena.html">stop motion</a> y dos motion graphics: uno de marca personal y otro de un empaque. En perfil innprendedor <a href="proyecto-perfil-innprendedor.html">diseño mi perfil</a> y hago el rebranding y la camiseta de <a href="proyecto-flama.html">Flama</a>, Escuela de Liderazgo.</p></li>
+                    <li class="linea__item linea__item--logro"><span class="linea__punto" aria-hidden="true"></span><span class="linea__fecha">2026-2 · 29 de octubre</span><p class="linea__titulo">🏆 Tercer puesto en la hackatón Colombia 5.0</p><p>Con Cielo Caicedo y Santiago Colmenares creamos <a href="proyecto-slotnova.html">SlotNova</a>, una página web que genera horarios escolares.</p></li>
+                    <li class="linea__item"><span class="linea__punto" aria-hidden="true"></span><span class="linea__fecha">2026-2 · Sexto semestre</span><p class="linea__titulo">Hoy: sexto semestre</p><p>En modelado 3D hago una espada a partir de una referencia; en fotografía digital, un postre con efecto flotante y un bodegón de naturaleza muerta; y en ingeniería web, esta página personal y mis videojuegos. Aparte de la universidad, hago la pieza gráfica de <a href="proyecto-love-market.html">Love Market</a> y la campaña <a href="proyecto-trio-amoroso.html">Trío Amoroso</a>.</p></li>
+                    <li class="linea__item"><span class="linea__punto" aria-hidden="true"></span><span class="linea__fecha">Lo que sigue</span><p class="linea__titulo">La meta</p><p>Seguir creciendo como multimedia.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="arcade-franja" aria-labelledby="titulo-arcade">
+            <div class="contenedor">
+                <div class="arcade-franja__caja">
+                    <div class="arcade-franja__info">
+                        <span class="arcade-franja__chip">Arcade · PC y celular</span>
+                        <p id="titulo-arcade" class="arcade-franja__titulo">Arcade Santisarm</p>
+                        <p class="arcade-franja__texto">¿Te animas a una partida? Juegos hechos por mí con ayuda de Claude, la IA de Anthropic, listos para jugar en tu navegador o en tu celular.</p>
+                        <a href="juegos.html" class="boton boton--primario arcade-franja__boton">Entrar al Arcade <span aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="arcade-pantalla" aria-hidden="true">
+                        <div class="arcade-pantalla__escena arcade-pantalla__escena--pong">
+                            <span class="arcade-pantalla__marcador">05 · 03</span>
+                            <span class="arcade-pantalla__red"></span>
+                            <span class="arcade-pantalla__raqueta arcade-pantalla__raqueta--a"></span>
+                            <span class="arcade-pantalla__raqueta arcade-pantalla__raqueta--b"></span>
+                            <span class="arcade-pantalla__pelota"></span>
+                        </div>
+                        <div class="arcade-pantalla__escena arcade-pantalla__escena--futbol">
+                            <span class="arcade-pantalla__marcador">02 · 01</span>
+                            <span class="arcade-pantalla__cancha"></span>
+                            <span class="arcade-pantalla__jug arcade-pantalla__jug--a1"></span>
+                            <span class="arcade-pantalla__jug arcade-pantalla__jug--a2"></span>
+                            <span class="arcade-pantalla__jug arcade-pantalla__jug--b1"></span>
+                            <span class="arcade-pantalla__jug arcade-pantalla__jug--b2"></span>
+                            <span class="arcade-pantalla__balon"></span>
+                        </div>
+                        <span class="arcade-pantalla__inicio">▶ Press start</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contacto-rapido" aria-labelledby="titulo-contacto-rapido">
+            <span class="contacto-rapido__orbe contacto-rapido__orbe--a" aria-hidden="true"></span>
+            <span class="contacto-rapido__orbe contacto-rapido__orbe--b" aria-hidden="true"></span>
+            <span class="contacto-rapido__estrellas" aria-hidden="true"></span>
+            <div class="contenedor">
+                <span class="contacto-rapido__chip"><span class="contacto-rapido__punto" aria-hidden="true"></span>Abierto a oportunidades, prácticas y proyectos</span>
+                <p id="titulo-contacto-rapido" class="contacto-rapido__titulo">Hablemos<span class="contacto-rapido__rota" aria-hidden="true">de <span class="contacto-rapido__palabra" data-palabras="tu equipo|tu proyecto|una práctica|una idea|un reto">tu equipo o proyecto</span></span></p>
+                <p class="contacto-rapido__subtitulo">¿Buscas a alguien creativo para tu equipo o tienes un proyecto en mente? Cuéntame qué necesitas y te respondo.</p>
+                <div class="contacto-rapido__acciones">
+                    <a href="contacto.html" class="boton boton--primario">Contáctame</a>
+                    <a href="https://www.linkedin.com/in/david-santiago-sarmiento-salguero-2a3740448" class="boton contacto-rapido__ghost" target="_blank" rel="noopener noreferrer">Ver mi LinkedIn</a>
+                </div>
+                <p class="contacto-rapido__correo">
+                    <a href="mailto:santisarm.multimedia@gmail.com">santisarm.multimedia@gmail.com</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor footer__contenedor">
+            <nav class="footer__redes" aria-label="Mis perfiles en línea">
+                <a href="https://www.linkedin.com/in/david-santiago-sarmiento-salguero-2a3740448" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.behance.net/davidssarmien1" target="_blank" rel="noopener noreferrer">Behance</a>
+                <a href="https://www.instagram.com/santisarmstudio" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.youtube.com/@SantisarmStudio" target="_blank" rel="noopener noreferrer">YouTube</a>
+                <a href="https://www.tiktok.com/@santisarmstudio" target="_blank" rel="noopener noreferrer">TikTok</a>
+            </nav>
+            <p class="footer__copy">© 2026 Santiago Sarmiento · Ingeniero Multimedia</p>
+        </div>
+    </footer>
+
+</body>
+</html>
