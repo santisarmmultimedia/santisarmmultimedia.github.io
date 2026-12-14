@@ -17,15 +17,15 @@ Bootstrap se usa solo en Contacto. **Tema espacial** (fondo azul noche con estre
 | `contacto.html` | Formulario (maqueta) + tarjetas de Correo y Ubicación |
 | `juegos.html` | **Arcade**: una nave y un planeta por cada juego. Al hacer clic, la nave viaja al planeta y entra al juego |
 | `futbol.html` | **Galaxy Gol** (fútbol). Igual que `cosmoball.html`: menú, juego en ventana, "Volver a la nave" y portada para celular |
-| `juegos/galaxy-gol/` | El juego Galaxy Gol (`index.html`, `css/`, `js/`, `img/`). Es una **copia** del repositorio `github.com/santisarm0607/galaxy-gol`, sin las guías PDF ni `una-sola-pagina/`, para que la página pese menos |
+| `juegos/galaxy-gol/` | El juego Galaxy Gol (`index.html`, `css/`, `js/`, `img/`). Es una **copia** del repositorio `github.com/santisarmmultimedia/galaxy-gol`, sin las guías PDF ni `una-sola-pagina/`, para que la página pese menos |
 | `invasion.html` y `war.html` | **Galaxy Invasion** (FPS 3D) y **Galaxy War** (combate espacial 3D). Igual que `cosmoball.html`: menú, juego en ventana, "Volver a la nave" y portada para celular |
-| `juegos/galaxy-invasion/` y `juegos/galaxy-war/` | Copias de los repositorios `github.com/santisarm0607/galaxy-invasion` (v0.8, entra por `html/index.html`) y `galaxy-war` (v3). Si cambias un juego, cámbialo en los dos lados. Necesitan internet (Three.js por CDN) |
+| `juegos/galaxy-invasion/` y `juegos/galaxy-war/` | Copias de los repositorios `github.com/santisarmmultimedia/galaxy-invasion` (v0.8, entra por `html/index.html`) y `galaxy-war` (v3). Si cambias un juego, cámbialo en los dos lados. Necesitan internet (Three.js por CDN) |
 | `nebula.html`, `strike.html` y `fingergol.html` | **Nebula Party**, **Galaxy Strike AR** y **FingerGol AR**. Igual que `cosmoball.html`; los dos de realidad aumentada piden la cámara (`allow="camera"`) |
-| `juegos/nebula-party/`, `juegos/galaxy-strike-ar/` y `juegos/fingergol-ar/` | Copias de sus repositorios en `github.com/santisarm0607/`. FingerGol AR va sin `servidor/` ni `pruebas/` (el modo en línea necesita servidor y queda desactivado) y entra por `cliente/index.html`. Si cambias un juego, cámbialo en los dos lados |
+| `juegos/nebula-party/`, `juegos/galaxy-strike-ar/` y `juegos/fingergol-ar/` | Copias de sus repositorios en `github.com/santisarmmultimedia/`. FingerGol AR va sin `servidor/` ni `pruebas/` (el modo en línea necesita servidor y queda desactivado) y entra por `cliente/index.html`. Si cambias un juego, cámbialo en los dos lados |
 | `orbix.html` | **ORBIX: Overdrive** (baloncesto 3D, 3 contra 3). Igual que `cosmoball.html`: menú, juego en ventana, "Volver a la nave" y portada para celular |
-| `juegos/orbix-overdrive/` | El juego ORBIX: Overdrive (`index.html`, `control.html`, `css/`, `js/`). Es una **copia** del repositorio `github.com/santisarm0607/orbix-overdrive`: si cambias el juego, cámbialo en los dos lados. Necesita internet (Three.js, PeerJS y el QR se cargan desde CDN) |
+| `juegos/orbix-overdrive/` | El juego ORBIX: Overdrive (`index.html`, `control.html`, `css/`, `js/`). Es una **copia** del repositorio `github.com/santisarmmultimedia/orbix-overdrive`: si cambias el juego, cámbialo en los dos lados. Necesita internet (Three.js, PeerJS y el QR se cargan desde CDN) |
 | `cosmoball.html` | **COSMOBALL** (ping-pong). Tiene el menú del portafolio, el juego en una ventana (`iframe`) y el botón "Volver a la nave". Las instrucciones están dentro del juego. En celular, en vez de la ventana, muestra una portada con el botón "Jugar" que abre el juego solo |
-| `juegos/cosmoball/` | El juego COSMOBALL completo (`html/`, `css/`, `js/`, su propio `NOTAS.md`). Es una **copia** del repositorio `github.com/santisarm0607/cosmoball`: si cambias el juego, cámbialo en los dos lados |
+| `juegos/cosmoball/` | El juego COSMOBALL completo (`html/`, `css/`, `js/`, su propio `NOTAS.md`). Es una **copia** del repositorio `github.com/santisarmmultimedia/cosmoball`: si cambias el juego, cámbialo en los dos lados |
 | `css/styles.css` | **Único archivo de estilos**, lo usan todas las páginas |
 | `js/main.js` | **El JavaScript de la página**, lo usan todas las páginas |
 | `js/arcade3d.js` | La escena 3D del Arcade (Three.js): nave, planetas y salto a hiperespacio. Solo la usa `juegos.html` |
@@ -303,7 +303,7 @@ Accesibilidad:
   - Descripciones nuevas en las tarjetas del manual de marca y del Trío Amoroso (en `portafolio.html` y en el inicio).
 
 - **2026-10-31** — **Código QR en el panel del Arcade.** Cada juego tiene su QR (`img/qr-galaxy-gol.svg`, `img/qr-cosmoball.svg`) con los colores de la página (azul noche sobre celeste claro, así se lee bien en cualquier celular). Llevan a `futbol.html` y `cosmoball.html` en `santisarmmultimedia.github.io`. Para un juego nuevo: generar su QR (en Python: `segno.make(url).save(..., dark="#1A2457", light="#F1F9FE", border=2, scale=1, omitsize=True)`) y poner `data-qr="img/qr-...svg"` en su planeta de `juegos.html`. En el celular el QR se esconde.
-- **2026-10-31** — **Galaxy Gol actualizado a la Versión 4.0** (copia de `santisarm0607/galaxy-gol`, solo `index.html` y `js/script.js` de `juegos/galaxy-gol/`): pase dirigido hacia donde apuntas y tecla Cambiar (H / L). La descripción del panel del Arcade (`juegos.html`) lo menciona.
+- **2026-10-31** — **Galaxy Gol actualizado a la Versión 4.0** (copia de `santisarmmultimedia/galaxy-gol`, solo `index.html` y `js/script.js` de `juegos/galaxy-gol/`): pase dirigido hacia donde apuntas y tecla Cambiar (H / L). La descripción del panel del Arcade (`juegos.html`) lo menciona.
 - **2026-10-31** — **Arcade tipo consola (`juegos.html`).**
   - Los planetas van en un recuadro a la izquierda y a la derecha hay un panel con la descripción del juego elegido (género, jugadores, controles y botón «Despegar»).
   - Se elige con clic/toque, con las flechas ← → o con los botones ◀ ▶; **Enter** (o clic en el planeta ya elegido) despega. La nave siempre mira al planeta elegido.
@@ -482,7 +482,7 @@ Accesibilidad:
 - Se quitó la franja de 4 cifras (Proyectos, Juegos, Semestre, Habilidades) del Inicio, junto con su CSS y la referencia `.cifra` en `js/main.js` y `js/efectos.js`. El conteo animado (`data-contar`) sigue en la portada del Portafolio.
 
 ## Juegos actualizados (7 de noviembre de 2026)
-- Se compararon los repositorios `santisarm0607/cosmoball` y `santisarm0607/galaxy-gol` con las copias de `juegos/` y se actualizaron los archivos que habían cambiado.
+- Se compararon los repositorios `santisarmmultimedia/cosmoball` y `santisarmmultimedia/galaxy-gol` con las copias de `juegos/` y se actualizaron los archivos que habían cambiado.
 - **COSMOBALL**: QR para que el rival se una a la sala en línea y juego en pantalla completa (`html/index.html`, `css/estilos.css`, `js/enlinea.js`, `LEEME.txt`, `NOTAS.md`).
 - **Galaxy Gol** (versiones 4.1 y 4.2): QR para entrar a la sala en línea y menús que caben en la pantalla, con columnas en pantallas anchas y acostadas (`index.html`, `css/style.css`, `js/script.js`, `NOTAS.md`, `README.md`).
 - El panel del Arcade (`juegos.html`) menciona ahora que en línea el rival entra escaneando un QR.

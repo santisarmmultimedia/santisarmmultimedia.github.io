@@ -16,7 +16,7 @@ Portafolio web de **Santiago Sarmiento (SantiSarm)**, estudiante de Ingeniería 
 | `contacto.html` | Formulario de contacto |
 
 Los juegos están en `juegos/` y tienen su propio repositorio:
-[cosmoball](https://github.com/santisarm0607/cosmoball) · [galaxy-gol](https://github.com/santisarm0607/galaxy-gol).
+[cosmoball](https://github.com/santisarmmultimedia/cosmoball) · [galaxy-gol](https://github.com/santisarmmultimedia/galaxy-gol).
 
 Hecho con HTML5, CSS3 y JavaScript (Canvas, Web Audio, LocalStorage, WebRTC con PeerJS). Bootstrap 5 solo en el formulario de contacto.
 Cómo está hecho todo: ver `NOTAS.md`.
