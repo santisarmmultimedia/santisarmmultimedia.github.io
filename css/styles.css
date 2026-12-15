@@ -6170,3 +6170,41 @@ html[data-tema="claro"] .ficha-juego__datos dt { color: color-mix(in srgb, var(-
 .proyecto__lupa { position: absolute; }
 .proyecto__ver:focus-visible { outline: none; }
 .proyecto:has(.proyecto__ver:focus-visible) { outline: 3px solid #7ddeff; outline-offset: 3px; }
+
+/* 4. Sobre mí: título fuerte, texto a tamaño de lectura (la linterna sigue funcionando) */
+.habilidades__titulo { font-weight: 700; }
+.sobre .sobre__texto { font-size: clamp(1.15rem, 2.2vw, 1.35rem); font-weight: 400; line-height: 1.65; max-width: 720px; }
+
+/* 5. Habilidades: herramientas y un proyecto de ejemplo (sin porcentajes) */
+.habs { list-style: none; margin: 0 auto; padding: 0; max-width: 1040px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; }
+.hab { display: flex; flex-direction: column; gap: 10px; padding: 20px; border: 1px solid var(--espacio-borde); border-radius: 16px; background: rgba(255, 255, 255, 0.03); text-align: left; }
+.hab__cab { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.hab__nombre { margin: 0; font-size: 1.1rem; font-weight: 700; color: var(--espacio-texto); }
+.hab__nivel { font-size: 0.85rem; color: var(--espacio-acento-texto); font-weight: 600; }
+.hab__herramientas { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.hab__herramientas li { padding: 4px 10px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; color: var(--espacio-texto); background: rgba(0, 184, 255, 0.14); border: 1px solid rgba(0, 184, 255, 0.35); }
+.hab__texto { margin: 0; font-size: 0.95rem; line-height: 1.55; color: var(--espacio-texto-suave); }
+.hab__ejemplo { margin-top: auto; padding: 10px 0 2px; font-size: 0.95rem; font-weight: 700; color: var(--espacio-acento-texto); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.hab__ejemplo:hover { text-decoration: underline; }
+html[data-tema="claro"] .hab { background: rgba(255, 255, 255, 0.7); border-color: rgba(11, 27, 91, 0.15); }
+html[data-tema="claro"] .hab__herramientas li { color: #0b1b5b; background: rgba(0, 184, 255, 0.12); border-color: rgba(11, 27, 91, 0.2); }
+
+/* 6. Foco visible con teclado en menú, logo y pie */
+.nav__enlace:focus-visible,
+.header__logo:focus-visible,
+.footer__redes a:focus-visible,
+.hab__ejemplo:focus-visible { outline: 3px solid #7ddeff; outline-offset: 4px; border-radius: 6px; }
+
+/* 7. Saltar al contenido: oculto hasta que se usa el teclado */
+.saltar { position: absolute; left: 16px; top: -100px; z-index: 10000; padding: 12px 20px; border-radius: 10px; background: #00b8ff; color: #0b1b5b; font-weight: 700; text-decoration: none; }
+.saltar:focus { top: 12px; outline: 3px solid #ffffff; outline-offset: 2px; }
+main:focus { outline: none; }
+
+/* 8. Ningún texto de lectura por debajo de 13 px, y la universidad del inicio más legible */
+.arcade-franja__chip, .boton-copiar, .ficha-juego__estado, .ficha__etiqueta, .ficha__otros, .sig,
+.filtro__numero, .linea__fecha, .paso__num, .pasos-ruta__nodo, .portada__etiqueta,
+.proyecto__categoria, .proyecto__destacado, .proyecto__lupa, .proyecto__etiquetas li,
+.ficha__datos dt, .ficha__datos dd, .portada__cifras, .contacto-rapido__chip,
+.proyecto__colaboracion, .proyecto__premio, .arcade__etiqueta-tip, .ficha-juego__qr-texto { font-size: 13px; }
+.hero__uni { opacity: 1; color: var(--espacio-texto); font-size: clamp(0.85rem, 1.7vw, 0.95rem); }
+.portada__cifras li > span:last-child, .ficha__otros small, .ficha__otros .sig, .pasos-ruta__nodo em { font-size: 13px; }
