@@ -4636,6 +4636,14 @@ html[data-tema="claro"] .proyecto__premio { color: #7a5600; background: rgba(255
 }
 @media (prefers-reduced-motion: reduce) { .marca { transition: none; } }
 
+/* Logo oficial Santisarm Studio (horizontal, negativo color: el header es azul en los dos temas) */
+.marca--img { display: block; height: 42px; width: auto; transition: height 0.25s ease, transform 0.25s ease; }
+.header--compacto .marca--img { height: 32px; }
+@media (max-width: 520px) {
+  .marca--img { height: 32px; }
+  .header--compacto .marca--img { height: 27px; }
+}
+
 /* ===========================================================
    14n. Pie de página con mis perfiles (LinkedIn, Behance, GitHub y redes)
    =========================================================== */
