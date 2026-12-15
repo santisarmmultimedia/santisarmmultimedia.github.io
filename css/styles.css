@@ -6150,3 +6150,23 @@ html[data-tema="claro"] .hero__curva { opacity: 1; }
 /* el logo de Behance es un dibujo relleno (los demás iconos son de línea) */
 .canal__icono--relleno svg { fill: #7ddeff; stroke: none; }
 html[data-tema="claro"] .canal__icono--relleno svg { fill: #0b1b5b; stroke: none; }
+
+/* ===========================================================
+   Accesibilidad (dic. 2026)
+   =========================================================== */
+/* Etiqueta y datos de cada planeta en Juegos: el color del planeta se aclara
+   en el tema oscuro y se oscurece en el claro para pasar el contraste AA (4.5:1) */
+.ficha-juego__etiqueta,
+.ficha-juego__datos dt { color: color-mix(in srgb, var(--color) 70%, #ffffff); }
+html[data-tema="claro"] .ficha-juego__etiqueta,
+html[data-tema="claro"] .ficha-juego__datos dt { color: color-mix(in srgb, var(--color) 45%, #0b1b5b); }
+
+/* Toda la tarjeta de proyecto lleva al proyecto (área táctil grande).
+   La imagen que se amplía queda por encima y sigue funcionando. */
+.proyecto:has(.proyecto__ver) { cursor: pointer; }
+.proyecto__ver::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
+.proyecto__imagen[role="button"],
+.proyecto__lupa { position: relative; z-index: 2; }
+.proyecto__lupa { position: absolute; }
+.proyecto__ver:focus-visible { outline: none; }
+.proyecto:has(.proyecto__ver:focus-visible) { outline: 3px solid #7ddeff; outline-offset: 3px; }
