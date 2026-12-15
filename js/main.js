@@ -1098,7 +1098,6 @@ function iniciarArcade() {
     panel.querySelector('.ficha-juego__genero').textContent = planeta.dataset.genero;
     panel.querySelector('.ficha-juego__jugadores').textContent = planeta.dataset.jugadores;
     panel.querySelector('.ficha-juego__controles').textContent = planeta.dataset.controles;
-    panel.querySelector('.ficha-juego__hecho').textContent = planeta.dataset.hecho || 'Todavía por hacer.';
     // el planeta de la ficha es una imagen sacada de la escena 3D, y el panel toma el color del planeta
     const imagenPlaneta = panel.querySelector('.ficha-juego__planeta');
     imagenPlaneta.src = 'img/planeta-' + planeta.dataset.mini + '.webp';
@@ -1160,7 +1159,6 @@ function iniciarArcade() {
       copia.querySelector('.ficha-juego__genero').textContent = p.dataset.genero;
       copia.querySelector('.ficha-juego__jugadores').textContent = p.dataset.jugadores;
       copia.querySelector('.ficha-juego__controles').textContent = p.dataset.controles;
-      copia.querySelector('.ficha-juego__hecho').textContent = p.dataset.hecho || 'Todavía por hacer.';
       copia.querySelector('.ficha-juego__qr').hidden = !p.dataset.qr;
       mayor = Math.max(mayor, copia.offsetHeight);
     });
