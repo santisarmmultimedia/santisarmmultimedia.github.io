@@ -503,7 +503,7 @@ Accesibilidad:
 
 ## Diseño y accesibilidad (14 de diciembre de 2026)
 - Títulos de sección en negrita (700). «Sobre mí»: el párrafo pasa a tamaño de lectura (≈19–22 px, peso normal); la linterna sigue igual.
-- Habilidades: sin barras ni porcentajes. Ahora son 8 tarjetas `.habs > .hab` con nivel en palabras, herramientas y «Ver ejemplo» (enlace a un proyecto). `iniciarNiveles()` de `js/main.js` ya no encuentra `.areas` y no hace nada.
+- Habilidades: siguen las barras con nivel y %; al tocar una, el texto termina con sus herramientas y un enlace «Ver ejemplo» (`.nivel__extra`).
 - Enlace «Saltar al contenido» (`.saltar`) al inicio de las 25 páginas con `<main id="contenido">`.
 - Foco con teclado: contorno celeste #7DDEFF en menú, logo, pie y enlaces de habilidades.
 - Ningún texto de lectura baja de 13 px; la línea de la universidad del inicio va en color de texto normal.
