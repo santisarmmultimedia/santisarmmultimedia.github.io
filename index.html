@@ -144,54 +144,69 @@
         <section class="habilidades" aria-labelledby="titulo-habilidades">
             <div class="contenedor">
                 <p id="titulo-habilidades" class="habilidades__titulo">Habilidades</p>
-                <ul class="habs">
-                    <li class="hab">
-                        <div class="hab__cab"><p class="hab__nombre">Branding</p><span class="hab__nivel">Avanzado</span></div>
-                        <ul class="hab__herramientas" aria-label="Herramientas"><li>Illustrator</li></ul>
-                        <p class="hab__texto">Logos y manuales de marca completos, como el de Santisarm Animation, Flama y Love Market.</p>
-                        <a class="hab__ejemplo" href="proyecto-santisarm-animation.html">Ver ejemplo: Santisarm Animation <span aria-hidden="true">→</span></a>
-                    </li>
-                    <li class="hab">
-                        <div class="hab__cab"><p class="hab__nombre">Publicidad</p><span class="hab__nivel">Intermedio-alto</span></div>
-                        <ul class="hab__herramientas" aria-label="Herramientas"><li>Illustrator</li><li>Photoshop</li><li>CapCut</li></ul>
-                        <p class="hab__texto">Piezas para clientes reales, como 1076 Perfumería, y para eventos como Love Market: conectar con lo que quiere el cliente.</p>
-                        <a class="hab__ejemplo" href="proyecto-trio-amoroso.html">Ver ejemplo: Campaña «Trío Amoroso» <span aria-hidden="true">→</span></a>
-                    </li>
-                    <li class="hab">
-                        <div class="hab__cab"><p class="hab__nombre">Animación</p><span class="hab__nivel">Intermedio</span></div>
-                        <ul class="hab__herramientas" aria-label="Herramientas"><li>After Effects</li><li>Premiere</li><li>App Stop Motion</li></ul>
-                        <p class="hab__texto">Animación 2D, stop motion y motion graphics en After Effects: aprendiendo y avanzando hacia el estudio.</p>
-                        <a class="hab__ejemplo" href="proyecto-la-ultima-cena.html">Ver ejemplo: La última cena <span aria-hidden="true">→</span></a>
-                    </li>
-                    <li class="hab">
-                        <div class="hab__cab"><p class="hab__nombre">Ilustración</p><span class="hab__nivel">Intermedio</span></div>
-                        <ul class="hab__herramientas" aria-label="Herramientas"><li>Illustrator</li></ul>
-                        <p class="hab__texto">Manejo muy bien Illustrator para piezas gráficas; los personajes los sigo practicando.</p>
-                        <a class="hab__ejemplo" href="proyecto-feu-doux.html">Ver ejemplo: Feu Doux Delux <span aria-hidden="true">→</span></a>
-                    </li>
-                    <li class="hab">
-                        <div class="hab__cab"><p class="hab__nombre">Fotografía digital</p><span class="hab__nivel">Intermedio</span></div>
-                        <ul class="hab__herramientas" aria-label="Herramientas"><li>Photoshop</li></ul>
-                        <p class="hab__texto">Buen ojo para tomar fotos y desarrollar conceptos, como el postre flotante y el bodegón; me falta aprender más edición.</p>
-                        <a class="hab__ejemplo" href="proyecto-dulce-suspension.html">Ver ejemplo: Dulce Suspensión <span aria-hidden="true">→</span></a>
-                    </li>
-                    <li class="hab">
-                        <div class="hab__cab"><p class="hab__nombre">UI/UX</p><span class="hab__nivel">Intermedio</span></div>
-                        <ul class="hab__herramientas" aria-label="Herramientas"><li>Figma</li></ul>
-                        <p class="hab__texto">Prototipos y flujos en Figma, todavía con apoyo.</p>
-                    </li>
-                    <li class="hab">
-                        <div class="hab__cab"><p class="hab__nombre">Modelado 3D</p><span class="hab__nivel">Intermedio</span></div>
-                        <ul class="hab__herramientas" aria-label="Herramientas"><li>3ds Max</li></ul>
-                        <p class="hab__texto">Modelado en 3ds Max con apoyo, como mi espada; en aprendizaje.</p>
-                    </li>
-                    <li class="hab">
-                        <div class="hab__cab"><p class="hab__nombre">Desarrollo Web</p><span class="hab__nivel">Intermedio</span></div>
-                        <ul class="hab__herramientas" aria-label="Herramientas"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>VS Code</li></ul>
-                        <p class="hab__texto">HTML, CSS y JavaScript: conozco lo básico y me apoyo en la IA para programar rápido, como en esta página.</p>
-                        <a class="hab__ejemplo" href="proyecto-slotnova.html">Ver ejemplo: SlotNova <span aria-hidden="true">→</span></a>
-                    </li>
-                </ul>
+                <div class="areas">
+                    <div class="area">
+                        <ul class="area__lista">
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-2" style="--nivel:85%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Branding</span><span class="nivel__dato">Avanzado · 85%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <div class="nivel__texto" id="nivel-2" hidden><p>Logos y manuales de marca completos, como el de Santisarm Animation, Flama y Love Market.</p><span class="nivel__extra"><span class="nivel__tools">Illustrator</span> · <a href="proyecto-santisarm-animation.html">Ver ejemplo: Santisarm Animation</a></span></div>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-4" style="--nivel:75%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Publicidad</span><span class="nivel__dato">Intermedio-alto · 75%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <div class="nivel__texto" id="nivel-4" hidden><p>Piezas para clientes reales, como 1076 Perfumería, y para eventos como Love Market: conectar con lo que quiere el cliente.</p><span class="nivel__extra"><span class="nivel__tools">Illustrator · Photoshop · CapCut</span> · <a href="proyecto-trio-amoroso.html">Ver ejemplo: Campaña «Trío Amoroso»</a></span></div>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-6" style="--nivel:60%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Animación</span><span class="nivel__dato">Intermedio · 60%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <div class="nivel__texto" id="nivel-6" hidden><p>Animación 2D, stop motion y motion graphics en After Effects: aprendiendo y avanzando hacia el estudio.</p><span class="nivel__extra"><span class="nivel__tools">After Effects · Premiere · App Stop Motion</span> · <a href="proyecto-la-ultima-cena.html">Ver ejemplo: La última cena</a></span></div>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-3" style="--nivel:55%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Ilustración</span><span class="nivel__dato">Intermedio · 55%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <div class="nivel__texto" id="nivel-3" hidden><p>Manejo muy bien Illustrator para piezas gráficas; los personajes los sigo practicando.</p><span class="nivel__extra"><span class="nivel__tools">Illustrator</span> · <a href="proyecto-feu-doux.html">Ver ejemplo: Feu Doux Delux</a></span></div>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-7" style="--nivel:55%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Fotografía digital</span><span class="nivel__dato">Intermedio · 55%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <div class="nivel__texto" id="nivel-7" hidden><p>Buen ojo para tomar fotos y desarrollar conceptos, como el postre flotante y el bodegón; me falta aprender más edición.</p><span class="nivel__extra"><span class="nivel__tools">Photoshop</span> · <a href="proyecto-dulce-suspension.html">Ver ejemplo: Dulce Suspensión</a></span></div>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-5" style="--nivel:50%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">UI/UX</span><span class="nivel__dato">Intermedio · 50%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <div class="nivel__texto" id="nivel-5" hidden><p>Prototipos y flujos en Figma, todavía con apoyo.</p><span class="nivel__extra"><span class="nivel__tools">Figma</span></span></div>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-8" style="--nivel:50%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Modelado 3D</span><span class="nivel__dato">Intermedio · 50%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <div class="nivel__texto" id="nivel-8" hidden><p>Modelado en 3ds Max con apoyo, como mi espada; en aprendizaje.</p><span class="nivel__extra"><span class="nivel__tools">3ds Max</span></span></div>
+                            </li>
+                            <li class="nivel">
+                                <button type="button" class="nivel__boton" aria-expanded="false" aria-controls="nivel-9" style="--nivel:50%">
+                                    <span class="nivel__cab"><span class="nivel__nombre">Desarrollo Web</span><span class="nivel__dato">Intermedio · 50%</span></span>
+                                    <span class="nivel__barra" aria-hidden="true"><span class="nivel__relleno"></span></span>
+                                </button>
+                                <div class="nivel__texto" id="nivel-9" hidden><p>HTML, CSS y JavaScript: conozco lo básico y me apoyo en la IA para programar rápido, como en esta página.</p><span class="nivel__extra"><span class="nivel__tools">HTML · CSS · JavaScript · VS Code</span> · <a href="proyecto-slotnova.html">Ver ejemplo: SlotNova</a></span></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="habilidades__pista">Toca una habilidad para ver más · la barra muestra mi nivel</p>
             </div>
         </section>
 
