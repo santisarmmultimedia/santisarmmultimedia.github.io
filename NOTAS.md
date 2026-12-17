@@ -508,3 +508,7 @@ Accesibilidad:
 - Foco con teclado: contorno celeste #7DDEFF en menú, logo, pie y enlaces de habilidades.
 - Ningún texto de lectura baja de 13 px; la línea de la universidad del inicio va en color de texto normal.
 - Juegos: etiqueta y datos de cada planeta con su color aclarado (oscuro) u oscurecido (claro) para pasar AA. Tarjetas de proyecto: toda la tarjeta es clicable (el enlace «Ver proyecto» se estira); la imagen ampliable queda encima.
+
+## Imágenes de tarjetas iguales (17 de diciembre de 2026)
+- Todas las imágenes de las tarjetas de proyecto (Inicio y Portafolio) tienen la misma proporción 12:7 (como las miniaturas de 720×420), con `object-fit: cover` desde arriba. «Ver completa» sigue mostrando la imagen entera.
+- Pendiente: hacer una miniatura de 720×420 para cada proyecto (ver `pendientes.md` del proyecto).

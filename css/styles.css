@@ -6201,3 +6201,9 @@ main:focus { outline: none; }
 .proyecto__colaboracion, .proyecto__premio, .arcade__etiqueta-tip, .ficha-juego__qr-texto { font-size: 13px; }
 .hero__uni { opacity: 1; color: var(--espacio-texto); font-size: clamp(0.85rem, 1.7vw, 0.95rem); }
 .portada__cifras li > span:last-child, .ficha__otros small, .ficha__otros .sig, .pasos-ruta__nodo em { font-size: 13px; }
+
+/* Tarjetas de proyecto: todas las imágenes del mismo tamaño (proporción 12:7, como las miniaturas de 720×420).
+   Las piezas verticales se recortan desde arriba; «Ver completa» sigue mostrando la imagen entera.
+   El espacio sobrante de una tarjeta más alta queda en el texto, con «Ver proyecto» abajo. */
+.proyecto__imagen { flex: none; width: 100%; height: auto; min-height: 0; aspect-ratio: 12 / 7; object-fit: cover; object-position: center top; }
+.proyecto__contenido { flex: 1 1 auto; }
