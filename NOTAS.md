@@ -512,4 +512,4 @@ Accesibilidad:
 ## Imágenes de tarjetas iguales (17 de diciembre de 2026)
 - Todas las imágenes de las tarjetas de proyecto (Inicio y Portafolio) tienen la misma proporción 12:7 (como las miniaturas de 720×420), con `object-fit: cover` desde arriba. «Ver completa» sigue mostrando la imagen entera.
 - Pendiente: hacer una miniatura de 720×420 para cada proyecto (ver `pendientes.md` del proyecto).
-- Miniaturas provisionales (17 dic.): `img/proyecto1…7-*-tarjeta.webp` (720×420) son recortes que llenan todo el espacio (la parte más reconocible de cada pieza). Cada `.proyecto__imagen` tiene `data-completa` con la imagen original, y el visor «Ver completa» usa esa (antes mostraba la miniatura recortada).
+- Portadas de tarjeta (17 dic.): `img/portada-<proyecto>.webp` (720×420), una portada diseñada aparte para cada uno de los 12 proyectos con su propia estética (fuentes y colores de cada pieza). Fuente editable: `covers.html` en la carpeta del proyecto `portafolio/portadas/`. Cada `.proyecto__imagen` tiene `data-completa` con la pieza original, y el visor «Ver completa» usa esa.
