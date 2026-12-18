@@ -463,7 +463,7 @@ function iniciarVisor() {
     const foto = tarjeta.querySelector('.proyecto__imagen');
     const colaboracion = tarjeta.querySelector('.proyecto__colaboracion');
 
-    imagen.src = foto.src;
+    imagen.src = foto.dataset.completa || foto.src;
     imagen.alt = foto.alt;
     visor.querySelector('.visor__categoria').textContent = tarjeta.querySelector('.proyecto__categoria').textContent;
     visor.querySelector('.visor__titulo').textContent = tarjeta.querySelector('.proyecto__titulo').textContent;
